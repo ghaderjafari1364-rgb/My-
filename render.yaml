@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: telegram-admin-panel-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python Bot.py
+    plan: free
